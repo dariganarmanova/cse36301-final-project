@@ -1,0 +1,24 @@
+=== Wisconsin Breast Cancer - SVM Results ===
+
+1. Dataset Information
+Total data: 569 samples, 30 features
+Train: 341, Val: 114, Test: 114
+
+2. SVM Model
+Best hyperparameters: {'C': 0.1, 'kernel': 'linear'}
+
+Validation Baseline Performance:
+  Accuracy: 0.9825
+  Precision: 0.9726
+  Recall: 1.0000
+  F1: 0.9861
+  ROC-AUC: 0.9974
+
+Test Final Performance:
+  Accuracy: 0.9825
+  Precision: 0.9861
+  Recall: 0.9861
+  F1: 0.9861
+  ROC-AUC: 0.9950
+
+3. 5-Fold Cross Validation (F1-score): 0.9746 ± 0.0183

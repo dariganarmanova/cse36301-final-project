@@ -1,0 +1,24 @@
+=== Wisconsin Breast Cancer - Logistic Regression Results ===
+
+1. Dataset Information
+Total data: 569 samples, 30 features
+Train: 341, Val: 114, Test: 114
+
+2. Logistic Regression Model
+Best hyperparameters: {'C': 0.1, 'penalty': 'l2', 'solver': 'liblinear'}
+
+Validation Baseline Performance:
+  Accuracy: 0.9825
+  Precision: 0.9859
+  Recall: 0.9859
+  F1: 0.9859
+  ROC-AUC: 0.9980
+
+Test Final Performance (Tuned):
+  Accuracy: 0.9825
+  Precision: 0.9861
+  Recall: 0.9861
+  F1: 0.9861
+  ROC-AUC: 0.9960
+
+3. 5-Fold Cross Validation (F1-score): 0.9837 ± 0.0117

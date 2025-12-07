@@ -1,0 +1,31 @@
+model,feature,influence
+LDA,mean radius,14.483356837367939
+LDA,mean texture,-0.36895796193764496
+LDA,mean perimeter,-10.886578203375818
+LDA,mean area,-2.1108785457617283
+LDA,mean smoothness,-0.022478415036563452
+LDA,mean compactness,4.208098198269418
+LDA,mean concavity,-2.1032831310105875
+LDA,mean concave points,-1.5684632297757106
+LDA,mean symmetry,-0.05313875510511057
+LDA,mean fractal dimension,-0.0044319560216844345
+LDA,radius error,-2.27635626312155
+LDA,texture error,0.07036165734818203
+LDA,perimeter error,0.8593071579762313
+LDA,area error,0.7926015357235024
+LDA,smoothness error,-0.8983765661834522
+LDA,compactness error,-0.02193532665009104
+LDA,concavity error,2.03117873048904
+LDA,concave points error,-1.2306121633084293
+LDA,symmetry error,-0.2647945898547527
+LDA,fractal dimension error,0.35687523555631606
+LDA,worst radius,-17.80352199211414
+LDA,worst texture,-0.8304453280979438
+LDA,worst perimeter,1.5442061733177317
+LDA,worst area,10.865679676135123
+LDA,worst smoothness,-0.23391744852356575
+LDA,worst compactness,-0.1994133703750175
+LDA,worst concavity,-1.5008348252681536
+LDA,worst concave points,-0.5759863662065927
+LDA,worst symmetry,-0.6500952832249312
+LDA,worst fractal dimension,-1.4668762788570668

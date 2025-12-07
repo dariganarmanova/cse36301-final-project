@@ -1,0 +1,24 @@
+=== Gaussian Naive Bayes Results ===
+
+1. Dataset Info
+Train: 341 | Val: 114 | Test: 114
+
+2. Best Hyperparameters:
+{'var_smoothing': np.float64(1e-12)}
+
+3. Baseline Validation Metrics:
+Accuracy: 0.9298
+Precision: 0.9437
+Recall: 0.9437
+F1: 0.9437
+ROC-AUC: 0.9872
+
+4. Final Test Metrics:
+Accuracy: 0.9386
+Precision: 0.9452
+Recall: 0.9583
+F1: 0.9517
+ROC-AUC: 0.9878
+
+5. CV Scores (F1):
+Mean=0.9448, Std=0.0082, Scores=[0.95348837 0.93181818 0.94117647 0.94382022 0.95348837]
